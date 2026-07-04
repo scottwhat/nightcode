@@ -22,5 +22,8 @@ function App() {
   );
 }
 
-const renderer = await createCliRenderer();
+const renderer = await createCliRenderer({
+  targetFPS: 60,
+  exitOnCtrlC: true,
+});
 createRoot(renderer).render(<App />);
